@@ -1,0 +1,6 @@
+com/example/model/User.class
+com/example/rest/HelloResource.class
+com/example/rest/ApplicationConfig.class
+com/example/rest/UserResource.class
+com/example/dao/UserDAO.class
+com/example/HelloServlet.class
